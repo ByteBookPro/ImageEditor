@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/.venv/
+*.egg-info/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pytest_cache/
+
+# Env files
+.env
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# DB & data
+*.db
+*.sqlite3
+backend/data/
+data/
+
+# Build outputs
+frontend/dist/
+backend/dist/
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
